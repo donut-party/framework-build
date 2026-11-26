@@ -47,5 +47,3 @@ symbol -- clearly copy-pasted from a different repo's `build.clj` and never
 updated. A shared, data-driven `build.clj` removes the boilerplate that
 causes that class of bug: there's no Clojure code left to copy and forget to
 edit, just a small data map.
-
-See project-management's `plans/framework-build/` for migration status.

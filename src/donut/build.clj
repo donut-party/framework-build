@@ -85,8 +85,8 @@
 
 (defn install
   "Build and install the jar to the local .m2 repo. Prints the installed
-  version, so scripts driving this (e.g. project-management's
-  rebuild-test-app) can capture it from stdout."
+  version, so scripts driving this (e.g. dough's rebuild-test-app) can
+  capture it from stdout."
   [opts]
   (let [opts (jar opts)]
     (b/install opts)
